@@ -164,3 +164,55 @@ img { display: block; max-width: 100%; height: auto; }
     border-left: 2px solid var(--line);
 }
 
+
+/* =========================================
+   NAVIGATION LOGO
+========================================= */
+
+.nav-brand {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    border: none;
+}
+
+.navbar-logo {
+    display: block;
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+    transition: opacity 0.2s ease;
+}
+
+.nav-brand:hover {
+    text-decoration: none;
+    border: none;
+}
+
+.nav-brand:hover .navbar-logo {
+    opacity: 0.75;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .navbar-logo {
+        height: 32px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+}
+
+
