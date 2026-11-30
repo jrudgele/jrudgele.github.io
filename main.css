@@ -215,4 +215,54 @@ img { display: block; max-width: 100%; height: auto; }
 
 }
 
+/* =========================================
+   PROFILE PHOTO AND INTRODUCTION
+========================================= */
+
+.intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 45px;
+    align-items: center;
+}
+
+.portrait {
+    width: 100%;
+    padding-top: 0;
+}
+
+.portrait img {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .intro {
+        grid-template-columns: minmax(0, 1fr) 200px;
+        gap: 25px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .portrait {
+        width: 220px;
+        margin: 0 auto;
+        order: -1;
+    }
+
+}
+
 
