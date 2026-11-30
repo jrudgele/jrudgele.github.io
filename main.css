@@ -66,3 +66,101 @@ img { display: block; max-width: 100%; height: auto; }
  .course { flex-direction: column; gap: 2px; }
  .footer-content { flex-wrap: wrap; }
 }
+
+
+/* =========================================
+   RESEARCH: ADDITIONAL FORMATTING
+========================================= */
+
+.paper-title a {
+    color: var(--main);
+    text-decoration: none;
+}
+
+.paper-title a:hover {
+    color: var(--main-deep);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.paper-status {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-style: italic;
+    color: var(--text-soft);
+    margin: 4px 0 8px;
+}
+
+.coauthors {
+    font-size: 15px;
+    color: var(--text);
+    margin: 4px 0;
+}
+
+/* Paper and abstract links */
+
+.paper-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 20px;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.abstract {
+    margin: 0;
+    min-width: 0;
+}
+
+.abstract summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    cursor: pointer;
+    color: var(--main);
+}
+
+.abstract summary::-webkit-details-marker {
+    display: none;
+}
+
+.abstract summary::after {
+    content: "+";
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.abstract[open] summary::after {
+    content: "−";
+}
+
+.abstract summary:hover {
+    color: var(--main-deep);
+}
+
+/* Expanded abstract */
+
+.paper-links:has(.abstract[open]) {
+    display: block;
+}
+
+.paper-links:has(.abstract[open]) > a {
+    float: left;
+    margin-right: 20px;
+}
+
+.abstract p {
+    clear: both;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.85;
+    color: var(--text);
+    text-align: left;
+    margin: 15px 0 5px;
+    padding: 4px 0 4px 18px;
+    border-left: 2px solid var(--line);
+}
+
