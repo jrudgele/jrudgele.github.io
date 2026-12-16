@@ -232,14 +232,43 @@ img {
 /* Profile photograph */
 
 .portrait {
+    position: relative;
+    isolation: isolate;
+
     width: 100%;
     max-width: none;
 
     padding: 0;
     margin: 0;
+
+    overflow: visible;
 }
 
+/* Watercolor background */
+
+.portrait::before {
+    content: "";
+    position: absolute;
+
+    height: 125%;
+    aspect-ratio: 1 / 1;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: url("watercolor-blue.png")
+                center / contain no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Profile image */
+
 .portrait img {
+    position: relative;
     display: block;
 
     width: 100%;
@@ -248,7 +277,6 @@ img {
 
     border-radius: 2px;
 }
-
 
 /* Contact information */
 
