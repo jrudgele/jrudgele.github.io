@@ -242,14 +242,24 @@ img {
     margin: 0 auto;
     padding: 0;
 
-    background-image: url("watercolor-sweep.png");
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    background-position: right bottom;
+    background: none;
 }
 
 .portrait::before {
-    content: none;
+    content: "";
+    position: absolute;
+
+    width: 150%;
+    height: 140%;
+
+    right: -8%;
+    bottom: -8%;
+
+    background: url("watercolor-sweep.png")
+                center / 100% 100% no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
 }
 
 .portrait img {
@@ -541,6 +551,14 @@ img {
     margin: 0 auto;
 }
 
+   @media (max-width: 600px) {
+    .portrait::before {
+        width: 120%;
+        height: 120%;
+        right: -5%;
+        bottom: -5%;
+    }
+}
 .portrait img {
     transform: translate(3%, 4%) scale(0.90);
 }
