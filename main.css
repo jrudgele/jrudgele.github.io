@@ -238,7 +238,9 @@ img {
     isolation: isolate;
 
     width: 100%;
-    padding: 25px;
+    max-width: none;
+
+    padding: 0;
     margin: 0;
 
     overflow: visible;
@@ -250,11 +252,12 @@ img {
     content: "";
     position: absolute;
 
-    height: 140%;
+    height: calc(100% + 100px);
     aspect-ratio: 1 / 1;
 
     top: 50%;
     left: 50%;
+
     transform: translate(-50%, -50%);
 
     background: url("watercolor-blue.png")
@@ -275,7 +278,6 @@ img {
 
     border-radius: 2px;
 }
-
 /* Contact information */
 
 .contact-links {
