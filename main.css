@@ -238,8 +238,10 @@ img {
     width: 100%;
     max-width: 380px;
 
-    padding: 7% 9% 10% 7%;
+    container-type: inline-size;
+
     margin: 0 auto;
+    padding: 0;
 
     background: url("watercolor-blue.png")
                 center / 100% 100% no-repeat;
@@ -253,7 +255,10 @@ img {
     display: block;
 
     width: 100%;
+    max-width: none;
     height: auto;
+
+    padding: 11cqw 12cqw 14cqw 11cqw;
 
     border-radius: 2px;
 }
