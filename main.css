@@ -189,14 +189,12 @@ img {
 .intro {
     display: grid;
 
-    grid-template-columns: minmax(0, 1fr) 320px;
+    grid-template-columns: minmax(0, 1fr) 380px;
 
-    gap: 80px;
+    gap: 40px;
     align-items: center;
 
-    padding-top: 30px;
-    padding-bottom: 60px;
-
+    padding-bottom: 32px;
     border-bottom: 1px solid var(--line);
     margin-bottom: 28px;
 }
@@ -238,39 +236,24 @@ img {
     isolation: isolate;
 
     width: 100%;
-    max-width: none;
+    max-width: 380px;
 
-    padding: 0;
-    margin: 0;
-
-    overflow: visible;
-}
-
-/* Watercolor background */
-
-.portrait::before {
-    content: "";
-    position: absolute;
-
-    height: calc(100% + 100px);
-    aspect-ratio: 1 / 1;
-
-    top: 50%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
+    padding: 35px;
+    margin: 0 auto;
 
     background: url("watercolor-blue.png")
-                center / contain no-repeat;
+                center / 100% 100% no-repeat;
+}
 
-    z-index: -1;
-    pointer-events: none;
+/* Remove the previous watercolor layer */
+
+.portrait::before {
+    content: none;
 }
 
 /* Profile image */
 
 .portrait img {
-    position: relative;
     display: block;
 
     width: 100%;
@@ -722,13 +705,14 @@ img {
     }
 
     .portrait {
-        grid-row: 1;
+    grid-row: 1;
 
-        width: 280px;
-        max-width: 100%;
+    width: 320px;
+    max-width: 100%;
 
-        margin: 0 auto;
-    }
+    padding: 30px;
+    margin: 0 auto;
+}
 
     .intro-text h1 {
         font-size: 38px;
