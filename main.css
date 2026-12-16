@@ -238,11 +238,11 @@ img {
     width: 100%;
     max-width: 380px;
 
-    padding: 40px 60px 60px 40px;
+    padding: 7% 9% 10% 7%;
     margin: 0 auto;
 
     background: url("watercolor-blue.png")
-                center / 105% 105% no-repeat;
+                center / 100% 100% no-repeat;
 }
 
 .portrait::before {
@@ -530,13 +530,9 @@ img {
     width: 320px;
     max-width: 100%;
 
-    padding: 25px 35px 35px 25px;
     margin: 0 auto;
 }
    
-.portrait::before {
-    height: 120%;
-}
 
 }
 /* =========================================
