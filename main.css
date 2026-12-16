@@ -252,7 +252,7 @@ img {
     content: "";
     position: absolute;
 
-    height: 150%;
+    height: 200%;
     aspect-ratio: 1 / 1;
 
     top: 50%;
