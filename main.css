@@ -238,20 +238,16 @@ img {
     width: 100%;
     max-width: 380px;
 
-    padding: 35px;
+    padding: 40px 60px 60px 40px;
     margin: 0 auto;
 
     background: url("watercolor-blue.png")
-                center / 112% 112% no-repeat;
+                center / 100% 100% no-repeat;
 }
-
-/* Remove the previous watercolor layer */
 
 .portrait::before {
     content: none;
 }
-
-/* Profile image */
 
 .portrait img {
     display: block;
