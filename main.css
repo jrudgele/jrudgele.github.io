@@ -242,7 +242,7 @@ img {
     margin: 0 auto;
 
     background: url("watercolor-blue.png")
-                center / 100% 100% no-repeat;
+                center / 105% 105% no-repeat;
 }
 
 .portrait::before {
