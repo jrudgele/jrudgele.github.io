@@ -238,9 +238,7 @@ img {
     isolation: isolate;
 
     width: 100%;
-    max-width: none;
-
-    padding: 0;
+    padding: 25px;
     margin: 0;
 
     overflow: visible;
@@ -252,12 +250,11 @@ img {
     content: "";
     position: absolute;
 
-    height: 200%;
+    height: 140%;
     aspect-ratio: 1 / 1;
 
     top: 50%;
     left: 50%;
-
     transform: translate(-50%, -50%);
 
     background: url("watercolor-blue.png")
@@ -274,7 +271,6 @@ img {
     display: block;
 
     width: 100%;
-    max-width: none;
     height: auto;
 
     border-radius: 2px;
