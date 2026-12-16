@@ -239,12 +239,13 @@ img {
     max-width: 380px;
 
     container-type: inline-size;
-
     margin: 0 auto;
     padding: 0;
 
-    background: url("watercolor-blue.png")
-                center / 100% 100% no-repeat;
+    background-image: url("watercolor-sweep.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: right bottom;
 }
 
 .portrait::before {
@@ -260,8 +261,12 @@ img {
 
     padding: 11cqw 12cqw 14cqw 11cqw;
 
+    transform: translate(5%, 7%) scale(0.90);
+
+    border: none;
     border-radius: 2px;
 }
+
 /* Contact information */
 
 .contact-links {
