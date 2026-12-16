@@ -536,13 +536,14 @@ img {
 
    .portrait {
     grid-row: 1;
-
     width: 320px;
     max-width: 100%;
-
     margin: 0 auto;
 }
-   
+
+.portrait img {
+    transform: translate(3%, 4%) scale(0.90);
+}
 
 }
 /* =========================================
